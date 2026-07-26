@@ -1,0 +1,6 @@
+{
+  "name": "OrionX - Luxury Tech Agency",
+  "description": "Futuristic cinematic agency platform with AI Smart Sales Bot, dark neon aesthetic, and luxury service specializations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
